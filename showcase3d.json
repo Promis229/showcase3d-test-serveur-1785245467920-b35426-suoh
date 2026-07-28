@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "slug": "test-serveur-1785245467920-b35426",
+  "ownerId": "b354265c-74d1-4aa8-994b-91a131ea08a0",
+  "productName": "Test Serveur 1785245467920",
+  "whatsapp": null,
+  "style": "apple",
+  "createdAt": "2026-07-28T13:31:07.923Z",
+  "updatedAt": "2026-07-28T13:31:17.023Z",
+  "steps": {
+    "analyze": {
+      "status": "done",
+      "at": "2026-07-28T13:31:07.924Z",
+      "durationMs": 0
+    },
+    "logo": {
+      "status": "done",
+      "at": "2026-07-28T13:31:07.925Z",
+      "durationMs": 0
+    },
+    "exploded": {
+      "status": "done",
+      "at": "2026-07-28T13:31:07.925Z",
+      "durationMs": 0
+    },
+    "video": {
+      "status": "done",
+      "at": "2026-07-28T13:31:09.359Z",
+      "durationMs": 1433
+    },
+    "frames": {
+      "status": "done",
+      "at": "2026-07-28T13:31:16.948Z",
+      "durationMs": 7588
+    },
+    "palette": {
+      "status": "done",
+      "at": "2026-07-28T13:31:16.955Z",
+      "durationMs": 6
+    },
+    "build": {
+      "status": "done",
+      "at": "2026-07-28T13:31:16.989Z",
+      "durationMs": 34
+    },
+    "deploy": {
+      "status": "done",
+      "at": "2026-07-28T13:31:17.023Z",
+      "durationMs": 34
+    }
+  },
+  "analysis": null,
+  "palette": {
+    "accent": "#eaab74",
+    "bg": "#0a0a0f",
+    "text": "#f5f5f7",
+    "raw": {
+      "byFrequency": [
+        "#a95e2c",
+        "#c37742",
+        "#b96833",
+        "#be6e39",
+        "#94572e"
+      ],
+      "bySaturation": [
+        "#eaab74",
+        "#e1a46f",
+        "#dd9f6a",
+        "#8a4a22",
+        "#a95e2c"
+      ]
+    },
+    "contrastTextBg": 18.14
+  },
+  "deploy": null,
+  "github": null,
+  "costEstimateUsd": 0
+}
